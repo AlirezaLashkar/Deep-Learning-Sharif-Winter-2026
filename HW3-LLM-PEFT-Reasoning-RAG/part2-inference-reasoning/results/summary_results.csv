@@ -1,0 +1,7 @@
+method,accuracy,invalid_rate,avg_generated_tokens,avg_latency_seconds
+Direct /no_think,0.09375,0.0,47.5,0.7846613109374516
+CoT /no_think,0.453125,0.0,256.0,3.194762687499974
+CoT /think,0.265625,0.0,512.0,6.420265475000065
+Self-consistency N=5,0.515625,0.0,1266.25,16.829995785937456
+Few-shot k=1,0.46875,0.0,183.375,2.194302348437361
+Self-refinement,0.515625,0.0,489.75,6.494021795312449

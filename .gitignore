@@ -1,0 +1,14 @@
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Datasets & Model Checkpoints
+data/
+datasets/
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.bin
