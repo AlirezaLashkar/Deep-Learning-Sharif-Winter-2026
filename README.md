@@ -65,6 +65,20 @@ Deep-Learning-Sharif-Fall-2026/
 
 ---
 
+## Projects by Technical Domain
+
+| Technical Domain | Included Projects & Modules | Key Results |
+| :--- | :--- | :--- |
+| **Computer Vision & Segmentation** | [Emoji CNN](HW2-CNN-Segmentation-RNN/part1-emoji-cnn) · [CAPTCHA Segmentation](HW2-CNN-Segmentation-RNN/part2-captcha-segmentation) | `93.60%` Emoji CNN test accuracy (`0.9343` macro F1); 5-digit noisy CAPTCHA segmentation + reader on `500` unseen sequences |
+| **Generative Models & Diffusion** | [CelebA-HQ VAEs](HW4-Generative-Models-VAE-DDPM-VQVAE2/part1-vae-celeba) · [DDPM + CFG](HW4-Generative-Models-VAE-DDPM-VQVAE2/part2-ddpm-diffusion) · [VQ-VAE-2](HW4-Generative-Models-VAE-DDPM-VQVAE2/part3-vqvae2-omniglot) · [SD2 Image Editing](HW5-SSL-CLIP-Diffusion-Editing/part3-diffusion-editing) | `U-Net Skip` VAE (`28.91` PSNR / `0.92` SSIM); DDPM `FID = 0.3397`; `48×` SD2 VAE (`25.67 dB`), InstructPix2Pix & 9-channel inpainting |
+| **Self-Supervised & Vision-Language** | [SimCLR (STL-10)](HW5-SSL-CLIP-Diffusion-Editing/part1-simclr-ssl) · [CLIP LoRA + FAISS + SD](HW5-SSL-CLIP-Diffusion-Editing/part2-clip-lora-retrieval-sd) | SimCLR linear-eval `62.30%` vs `28.00%` random init; CLIP RESISC45 `67.79% → 95.17%` w/ LoRA + FAISS retrieval |
+| **LLMs, Reasoning & RAG** | [QLoRA / LoRA Transfer](HW3-LLM-PEFT-Reasoning-RAG/part1-peft-lora-qlora) · [GSM8K Reasoning](HW3-LLM-PEFT-Reasoning-RAG/part2-inference-reasoning) · [FLAN-T5 RAG](HW3-LLM-PEFT-Reasoning-RAG/part3-rag-pipeline) | Mixed LoRA `0.597` vs `0.393` base EM; GSM8K `9.38% → 51.56%` (Self-Consistency & Self-Refinement); conversational RAG |
+| **Sequence Modeling & NLP** | [IMDB RNN & LSTM](HW2-CNN-Segmentation-RNN/part3-rnn-lstm-sentiment) | `86.23%` IMDB test accuracy with gated LSTM vs vanilla RNN |
+| **Neural Foundations & Optimizers** | [PyTorch Basics](HW1-Foundations-MLP-Optimizers/part1-pytorch-basics) · [NumPy MLP](HW1-Foundations-MLP-Optimizers/part2-mlp-from-scratch) · [Optimizers](HW1-Foundations-MLP-Optimizers/part3-optimizers) | Pure-NumPy MLP verified via gradient check (`8.88e-09` error); SGD, Momentum, AdaGrad, RMSProp & Adam from scratch |
+| **Theoretical Exams** | [`exams/`](exams) | `Quiz1_Solutions.pdf`, `Quiz2.pdf`, `Midterm_Exam.pdf`, `Final_Exam.pdf` |
+
+---
+
 ## Curriculum Summary at a Glance
 
 | Homework | Core Theme | Key Highlights & Observed Results |
