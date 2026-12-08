@@ -2,12 +2,12 @@
 
 # Deep-Learning-Sharif-Fall-2026
 
-### Graduate Deep Learning Assignments (HW1–HW5) & Exams — From NumPy MLPs to LLMs, VAEs, Diffusion & Vision-Language Models
+### Graduate Deep Learning Assignments (HW1–HW5 Practical & Theory) & Exams — From NumPy MLPs to LLMs, VAEs, Diffusion & Vision-Language Models
 
 [![Course](https://img.shields.io/badge/Course-Deep%20Learning%20(Fall%202026)-0F4C81?style=flat-square)](https://github.com/AlirezaLashkar/Deep-Learning-Sharif-Fall-2026)
 [![University](https://img.shields.io/badge/Sharif%20University%20of%20Technology-CE%20Dept.-0D9488?style=flat-square)](https://github.com/AlirezaLashkar/Deep-Learning-Sharif-Fall-2026)
 [![Framework](https://img.shields.io/badge/PyTorch%20%7C%20NumPy%20%7C%20HF%20Diffusers-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)](https://pytorch.org/)
-[![Assessments](https://img.shields.io/badge/5%20Homeworks%20(15%20Notebooks)%20%2B%204%20Exams-16A34A?style=flat-square)](https://github.com/AlirezaLashkar/Deep-Learning-Sharif-Fall-2026)
+[![Assessments](https://img.shields.io/badge/5%20Practical%20%2B%205%20Theory%20HWs%20%C2%B7%206%20Exams-16A34A?style=flat-square)](https://github.com/AlirezaLashkar/Deep-Learning-Sharif-Fall-2026)
 
 *Graduate Coursework & Examinations for **Deep Learning** — Instructed by **Dr. Mahdieh Soleymani Baghshah***  
 *Department of Computer Engineering, Sharif University of Technology · Fall 2026*
@@ -18,7 +18,7 @@
 
 ## Overview
 
-This repository brings together the complete practical coursework (**5 homeworks, 15 implementation notebooks, and modular Python utilities**) alongside **4 official course examination & solution papers** (`exams/`) from the graduate **Deep Learning** course at **Sharif University of Technology**, instructed by **Dr. Mahdieh Soleymani Baghshah**.
+This repository brings together the complete practical coursework (**5 homeworks, 15 implementation notebooks, and modular Python utilities**), all **5 theoretical assignment sets (Questions & Analytical Solutions)** (`theory/`), and **6 official course quiz & exam papers** (`exams/`) from the graduate **Deep Learning** course at **Sharif University of Technology**, instructed by **Dr. Mahdieh Soleymani Baghshah**.
 
 The projects progress systematically across the full modern deep learning stack:
 - **Foundations & Optimization (`HW1`):** Tensor memory semantics, NumPy-only backpropagation verified by finite-difference gradient checks, and first-order adaptive optimizers from scratch.
@@ -53,9 +53,17 @@ Deep-Learning-Sharif-Fall-2026/
 │   ├── part1-simclr-ssl/              # P1_SimCLR.ipynb
 │   ├── part2-clip-lora-retrieval-sd/  # P2_CLIP_LoRA_SD.ipynb
 │   └── part3-diffusion-editing/       # P3_Diffusion_Editing.ipynb
+├── theory/
+│   ├── HW1_Theory_Questions_and_Solutions.pdf   # HW1 Questions + Solutions (Jacobians, Backprop, Optimizers, Newton, Lipschitz, Lasso/Ridge)
+│   ├── HW2_Theory_Questions_and_Solutions.pdf   # HW2 Questions + Solutions (Conv Equivariance, ShuffleNet, RepVGG, BPTT, LSTM/GRU/MGU)
+│   ├── HW3_Theory_Questions_and_Solutions.pdf   # HW3 Questions + Solutions (MHA Pruning, Pre/Post-LN, LoRA, MACs, ViT/Swin/DETR, RoPE)
+│   ├── HW4_Theory_Questions_and_Solutions.pdf   # HW4 Questions + Solutions (LVAE, f-GAN/WGAN, DDPM ELBO, Score ODE/DDIM, SGLD & CFG)
+│   └── HW5_Theory_Solutions.pdf                 # HW5 Analytical Solutions (CLIP/CoOp, BLIP-2/LLaVA, MoCo/BYOL/DINO/MAE, InfoNCE/SimCLR)
 ├── exams/
 │   ├── Quiz1_Solutions.pdf            # Quiz 1 full solution key (backprop, sigmoid saturation, SGD step bound)
 │   ├── Quiz2.pdf                      # Quiz 2 (CNN receptive fields, U-Net dims, Faster R-CNN, RNN/LSTM derivatives)
+│   ├── Quiz3.pdf                      # Quiz 3 (Attention complexity O(TD²) vs Softmax, LoRA gradients/init, LayerNorm/Pre-LN)
+│   ├── Quiz4_Solutions.pdf            # Quiz 4 full solution key (GAN vs WGAN/VAE, ELBO reparam vs score-function, ISM & Diffusion)
 │   ├── Midterm_Exam.pdf               # Midterm Exam (105 min: optimization, conv backprop, RPN, Transformer captioning, RLHF/ICL)
 │   └── Final_Exam.pdf                 # Final Exam (120 min: BERT, CFG, LoRA init, DDPM KL/ELBO, cGAN, SimCLR/BYOL, ICL as GD)
 ├── assets/figures/                    # Extracted benchmark & diagnostic visualizations
@@ -75,7 +83,8 @@ Deep-Learning-Sharif-Fall-2026/
 | **LLMs, Reasoning & RAG** | [QLoRA / LoRA Transfer](HW3-LLM-PEFT-Reasoning-RAG/part1-peft-lora-qlora) · [GSM8K Reasoning](HW3-LLM-PEFT-Reasoning-RAG/part2-inference-reasoning) · [FLAN-T5 RAG](HW3-LLM-PEFT-Reasoning-RAG/part3-rag-pipeline) | Mixed LoRA `0.597` vs `0.393` base EM; GSM8K `9.38% → 51.56%` (Self-Consistency & Self-Refinement); conversational RAG |
 | **Sequence Modeling & NLP** | [IMDB RNN & LSTM](HW2-CNN-Segmentation-RNN/part3-rnn-lstm-sentiment) | `86.23%` IMDB test accuracy with gated LSTM vs vanilla RNN |
 | **Neural Foundations & Optimizers** | [PyTorch Basics](HW1-Foundations-MLP-Optimizers/part1-pytorch-basics) · [NumPy MLP](HW1-Foundations-MLP-Optimizers/part2-mlp-from-scratch) · [Optimizers](HW1-Foundations-MLP-Optimizers/part3-optimizers) | Pure-NumPy MLP verified via gradient check (`8.88e-09` error); SGD, Momentum, AdaGrad, RMSProp & Adam from scratch |
-| **Theoretical Exams** | [`exams/`](exams) | `Quiz1_Solutions.pdf`, `Quiz2.pdf`, `Midterm_Exam.pdf`, `Final_Exam.pdf` |
+| **Theoretical Assignments** | [`theory/`](theory) | `HW1–HW4` Questions & Solutions + `HW5` Analytical Solutions (optimization, ShuffleNet/RepVGG, MHA/LoRA/RoPE/DETR, LVAE/WGAN/DDPM/CFG, CLIP/SSL) |
+| **Course Exams & Quizzes** | [`exams/`](exams) | `Quiz1_Solutions.pdf`, `Quiz2.pdf`, `Quiz3.pdf`, `Quiz4_Solutions.pdf`, `Midterm_Exam.pdf`, `Final_Exam.pdf` |
 
 ---
 
@@ -199,14 +208,30 @@ Deep-Learning-Sharif-Fall-2026/
 
 ---
 
-## Course Exams & Theoretical Assessments (`exams/`)
+## Theory Assignments — Questions & Analytical Solutions (`theory/`)
 
-All four official course assessments (plus Quiz 1 complete analytical solutions) are archived in [`exams/`](exams):
+All five theoretical problem sets and step-by-step analytical derivations (Persian, **Sharif CE Deep Learning**) are organized in [`theory/`](theory):
+
+| Document | Scope & Core Derivations Covered |
+| :--- | :--- |
+| [`HW1_Theory_Questions_and_Solutions.pdf`](theory/HW1_Theory_Questions_and_Solutions.pdf) | **Math, Backprop, Optimization & Regularization (21 pp., Q&A):** Chain rule Jacobians (`ReLU` diagonal, `Softmax` `sᵢ(δᵢⱼ - sⱼ)`), vectorized 2-layer `tanh` MLP backprop, `GD` on `50x² + y²`, `AdaGrad`/`RMSProp`/`Adam` bias correction, Newton's method quadratic convergence proof, Lipschitz bounds (`Lₖ ≤ L_σ ‖Wₖ‖₂`), and Lasso (`ℓ₁`) soft-thresholding vs. Ridge (`ℓ₂`) sparsity on whitened data |
+| [`HW2_Theory_Questions_and_Solutions.pdf`](theory/HW2_Theory_Questions_and_Solutions.pdf) | **CNNs, Efficient Vision, Re-Param & RNNs (26 pp., Q&A):** Convolution translation equivariance & Toeplitz equivalence (`MLP` parameter sharing), exact `5×5` conv forward/backward (`stride = 2, pad = 1`), `ShuffleNet` (Depthwise Separable FLOPs & SVD rank-1 bound, Group Conv, Channel Shuffle), `RepVGG` structural re-parameterization (`Conv+BN` fusion, `1×1 → 3×3`, ResNet block fusion, `-10.03%` FLOPs, `1.8×` Arithmetic Intensity), RNN `BPTT` vanishing/exploding gradients, `LSTM` vs. `GRU` equivalence, Constant Error Carousel (`CEC`) & `MGU` |
+| [`HW3_Theory_Questions_and_Solutions.pdf`](theory/HW3_Theory_Questions_and_Solutions.pdf) | **Transformers, PEFT, Inference Scaling, Vision ViT/DETR & RoPE (47 pp., Q&A):** Multi-Head Attention degeneracy & gated head pruning, `Post-LN` vs. `Pre-LN` gradient flow & `T-Fixup`, `LoRA` parameter reduction (`99.61%` at `d = k = 4096, r = 8`), dynamic vs. merged serving & inference-time verifier scaling (`6,000`-token budget), `Full Attention` (`206.16 GMAC`) vs. `Local Causal` (`73.01 GMAC`) vs. `Causal Conv` (`2,199.02 GMAC`), `Prompt Tuning` (`6,836×`) vs. `Prefix Tuning` (`712×`), `ViT` convolutional stem, `Swin` shifted windows, `DETR` Hungarian matching (`L1 + GIoU + no-object`), and Sinusoidal PE vs. `RoPE` (`qₘᵀ kₙ = qᵀ R((n - m)θ) k`) |
+| [`HW4_Theory_Questions_and_Solutions.pdf`](theory/HW4_Theory_Questions_and_Solutions.pdf) | **Hierarchical VAEs, f-GANs, DDPM & Guided Diffusion (29 pp., Q&A):** Ladder VAE (`LVAE`) top-down inference, hierarchical `KL` ELBO decomposition, precision-weighted Gaussian posterior fusion & `β` warm-up; `f`-GANs (Fenchel conjugates, forward vs. reverse `KL`, `L_D* = -log 4 + 2 D_JS`, Dirac `W₁` vs. `JS` saturation, Precision/Recall); `DDPM` closed-form reverse posterior, `L_VLB`-to-MSE derivation & `L_simple`; Tweedie's formula, Probability Flow `ODE` vs. `SDE`, deterministic `DDIM`; `SGLD`, Annealed Langevin, Classifier Guidance & Classifier-Free Guidance (`CFG`) |
+| [`HW5_Theory_Solutions.pdf`](theory/HW5_Theory_Solutions.pdf) | **CLIP, VLMs & Self-Supervised Learning (7 pp., Solutions):** `CLIP` contrastive objective vs. compositionality ("bag-of-concepts" & easy-negative dominance), `CoOp`/`CoCoOp` bias-variance & `λ_c L_CLIP + λ_g L_gen`; `MLP` projector vs. `Q-Former` (`BLIP-2` vs. `CLIP` vs. `LLaVA`); `MoCo` (`m = 0.999`), `BYOL` stop-gradient/predictor collapse avoidance, `DINO` centering vs. sharpening, `MAE` (`75%` masking = `93.75%` encoder savings); `InfoNCE` mutual information bound (`MI ≥ log N - L`) & `SimCLR` `2N × 2N` affinity memory (`1 GiB` at `N = 8192`) |
+
+---
+
+## Course Exams & Quizzes (`exams/`)
+
+All six official course quizzes and exams (including complete analytical solutions for Quiz 1 & Quiz 4) are archived in [`exams/`](exams):
 
 | Document | Scope & Core Theoretical Topics Covered |
 | :--- | :--- |
 | [`Quiz1_Solutions.pdf`](exams/Quiz1_Solutions.pdf) | Non-linearity necessity & saddle points in high dimensions; ill-conditioned curvature vs. RMSProp; overparameterized memorization; full backprop derivation & sigmoid saturation (`~10⁻²` damping); Taylor stability bound `0 < η < 2/λ_max` |
 | [`Quiz2.pdf`](exams/Quiz2.pdf) | Conv vs. FC layers & receptive fields (`4×4` stack); Inception vs. Residual blocks; Faster R-CNN RPN & bbox regression; unidirectional RNN recency bias; U-Net shape table; RNN vanishing gradient & LSTM cell partial derivatives |
+| [`Quiz3.pdf`](exams/Quiz3.pdf) | Self-Attention structural power (`W_V = X` bottleneck & `O(TD²)` associativity vs. Softmax `O(T²D)`), `LoRA` matrix gradients (`∂L/∂A`, `∂L/∂B`) & asymmetric zero/Gaussian init, and `LayerNorm` affine invariance + `Pre-LN` vs. `Post-LN` residual Jacobian (`I + J_F`) |
+| [`Quiz4_Solutions.pdf`](exams/Quiz4_Solutions.pdf) | `GAN` `min_G max_D` game, mode collapse, vanishing gradients, `WGAN` Wasserstein distance fix & `GAN` vs. `VAE` likelihood-vs.-sharpness trade-off; `ELBO` gradient variance (Reparameterization Trick vs. Score-Function / `REINFORCE`); Implicit Score Matching (`ISM`), manifold/low-density Langevin failure & denoising noise-prediction equivalence |
 | [`Midterm_Exam.pdf`](exams/Midterm_Exam.pdf) | Second-order Newton vs. first-order optimization, BatchNorm, Dropout as ensembling, Attention in Seq2Seq, Permutation-invariant Set Aggregation, 1D-CNN + AvgPool backprop, RPN anchor generation (`20×15×9`), ViT-style Transformer Image Captioning MLE, ICL vs. Full Fine-Tuning & RLHF |
 | [`Final_Exam.pdf`](exams/Final_Exam.pdf) | BERT `[MASK]` 80/10/10 trade-off, Classifier-Free Guidance (`w = 0, 1, >0`), RLHF KL penalty, LoRA asymmetric initialization (`B=0, A~N(0,σ²)`), shared `W_Q = W_K` attention symmetry, DDPM step-compression vs. DDIM, β-VAE disentanglement vs. posterior collapse, VLM connector warmup, cGAN objective (`D_adv + D_class`), SimCLR NT-Xent collapse prevention & BYOL predictor/EMA collapse analysis, Linear Attention as implicit Gradient Descent in In-Context Learning, and DDPM KL-to-`L_simple` equivalence |
 
